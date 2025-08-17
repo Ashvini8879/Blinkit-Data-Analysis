@@ -19,7 +19,7 @@ Here’s the interactive dashboard created in Excel:
 
  <img width="770" height="397" alt="image" src="https://github.com/user-attachments/assets/ccac186d-74e9-4f8a-ac7f-02042cde7b9b" />
 
-
+---
 Features:  
 - Sales by Outlet Size, Location, Type.  
 - Fat Content Contribution.  
@@ -128,5 +128,4 @@ Some key insights using SQL:
 * 🎓 MCA Student | Aspiring Python & SQL Developer
 
 
-```
 
